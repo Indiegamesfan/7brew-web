@@ -1,0 +1,1873 @@
+[
+  {
+    "id": "orig_blondie_hot",
+    "name": "Blondie",
+    "family": "ORIGINAL_BREVES",
+    "type": "Hot",
+    "baseType": "Smooth Mix",
+    "flavors": [
+      "Caramel",
+      "Vanilla"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 2,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 10,
+      "L": 12
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Steam",
+    "notes": "Steam milk, pour over flavor/shots +1"
+  },
+  {
+    "id": "orig_blondie_iced",
+    "name": "Blondie",
+    "family": "ORIGINAL_BREVES",
+    "type": "Iced",
+    "baseType": "Smooth Mix",
+    "flavors": [
+      "Caramel",
+      "Vanilla"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 2,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Pour to mix line, Tom-Tom +1"
+  },
+  {
+    "id": "orig_blondie_chill",
+    "name": "Blondie",
+    "family": "ORIGINAL_BREVES",
+    "type": "Chill",
+    "baseType": "Whole Milk",
+    "flavors": [
+      "Caramel",
+      "Vanilla"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Fill",
+    "notes": "Machine Chiller (Leave room for flavor) +1"
+  },
+  {
+    "id": "orig_blondie_ma_chill",
+    "name": "Blondie",
+    "family": "ORIGINAL_BREVES",
+    "type": "MA Chill",
+    "baseType": "Req Milk",
+    "flavors": [
+      "Caramel",
+      "Vanilla"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 2,
+      "M": 3,
+      "L": 4
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 6,
+      "M": 9,
+      "L": 12
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Milk Alt Chiller: Blend with ice "
+  },
+  {
+    "id": "orig_blondie_decaf_chill",
+    "name": "Blondie",
+    "family": "ORIGINAL_BREVES",
+    "type": "Decaf Chill",
+    "baseType": "Whole Milk",
+    "flavors": [
+      "Caramel",
+      "Vanilla"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 2,
+      "M": 3,
+      "L": 4
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 6,
+      "M": 9,
+      "L": 12
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Decaf Chiller: Blend with ice "
+  },
+  {
+    "id": "orig_smooth_7_hot",
+    "name": "Smooth 7",
+    "family": "ORIGINAL_BREVES",
+    "type": "Hot",
+    "baseType": "Smooth Mix",
+    "flavors": [
+      "Wht Choc",
+      "Irish Crm"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 2,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 10,
+      "L": 12
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Steam",
+    "notes": "Steam milk, pour over flavor/shots "
+  },
+  {
+    "id": "orig_smooth_7_iced",
+    "name": "Smooth 7",
+    "family": "ORIGINAL_BREVES",
+    "type": "Iced",
+    "baseType": "Smooth Mix",
+    "flavors": [
+      "Wht Choc",
+      "Irish Crm"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 2,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Pour to mix line, Tom-Tom "
+  },
+  {
+    "id": "orig_smooth_7_chill",
+    "name": "Smooth 7",
+    "family": "ORIGINAL_BREVES",
+    "type": "Chill",
+    "baseType": "Whole Milk",
+    "flavors": [
+      "Wht Choc",
+      "Irish Crm"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Fill",
+    "notes": "Machine Chiller (Leave room for flavor) "
+  },
+  {
+    "id": "orig_cinn_roll_hot",
+    "name": "Cinn Roll",
+    "family": "ORIGINAL_BREVES",
+    "type": "Hot",
+    "baseType": "Smooth Mix",
+    "flavors": [
+      "Wht Choc",
+      "Brn Sug Cin"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 2,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 10,
+      "L": 12
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Steam",
+    "notes": "Steam milk, pour over flavor/shots "
+  },
+  {
+    "id": "orig_cinn_roll_iced",
+    "name": "Cinn Roll",
+    "family": "ORIGINAL_BREVES",
+    "type": "Iced",
+    "baseType": "Smooth Mix",
+    "flavors": [
+      "Wht Choc",
+      "Brn Sug Cin"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 2,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Pour to mix line, Tom-Tom "
+  },
+  {
+    "id": "orig_cinn_roll_chill",
+    "name": "Cinn Roll",
+    "family": "ORIGINAL_BREVES",
+    "type": "Chill",
+    "baseType": "Whole Milk",
+    "flavors": [
+      "Wht Choc",
+      "Brn Sug Cin"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Fill",
+    "notes": "Machine Chiller (Leave room for flavor) "
+  },
+  {
+    "id": "orig_triple_7_hot",
+    "name": "Triple 7",
+    "family": "ORIGINAL_BREVES",
+    "type": "Hot",
+    "baseType": "Smooth Mix",
+    "flavors": [
+      "Wht Choc",
+      "Irish Crm"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 2,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 6,
+      "M": 6,
+      "L": 6
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 6,
+      "M": 8,
+      "L": 10
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Steam",
+    "notes": "Note reduced milk lines "
+  },
+  {
+    "id": "orig_triple_7_iced",
+    "name": "Triple 7",
+    "family": "ORIGINAL_BREVES",
+    "type": "Iced",
+    "baseType": "Smooth Mix",
+    "flavors": [
+      "Wht Choc",
+      "Irish Crm"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 2,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 6,
+      "M": 6,
+      "L": 6
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Pour to mix line, Tom-Tom "
+  },
+  {
+    "id": "orig_triple_7_chill",
+    "name": "Triple 7",
+    "family": "ORIGINAL_BREVES",
+    "type": "Chill",
+    "baseType": "Whole Milk",
+    "flavors": [
+      "Wht Choc",
+      "Irish Crm"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 2
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Fill",
+    "notes": "Add shots to Machine Chiller "
+  },
+  {
+    "id": "mocha_brunette_hot",
+    "name": "Brunette",
+    "family": "ORIGINAL_MOCHAS",
+    "type": "Hot",
+    "baseType": "Mocha Mix",
+    "flavors": [
+      "Hazelnut",
+      "Caramel"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 10,
+      "L": 12
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Steam",
+    "notes": "Steam milk, pour over flavor/shots "
+  },
+  {
+    "id": "mocha_brunette_iced",
+    "name": "Brunette",
+    "family": "ORIGINAL_MOCHAS",
+    "type": "Iced",
+    "baseType": "Mocha Mix",
+    "flavors": [
+      "Hazelnut",
+      "Caramel"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Pour to mix line, Tom-Tom "
+  },
+  {
+    "id": "mocha_brunette_chill",
+    "name": "Brunette",
+    "family": "ORIGINAL_MOCHAS",
+    "type": "Chill",
+    "baseType": "Mocha Mix",
+    "flavors": [
+      "Hazelnut",
+      "Caramel"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Fill",
+    "notes": "Machine Chiller (Leave room for flavor) "
+  },
+  {
+    "id": "mocha_brunette_ma_chill",
+    "name": "Brunette",
+    "family": "ORIGINAL_MOCHAS",
+    "type": "MA Chill",
+    "baseType": "Req Milk",
+    "flavors": [
+      "Haz",
+      "Car",
+      "Dark Choc"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 2,
+      "M": 3,
+      "L": 4
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 6,
+      "M": 9,
+      "L": 12
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "MA Chiller: 1/2 Flavor is Dark Choc +1"
+  },
+  {
+    "id": "mocha_brunette_sf_chill",
+    "name": "Brunette",
+    "family": "ORIGINAL_MOCHAS",
+    "type": "SF Chill",
+    "baseType": "Whole Milk",
+    "flavors": [
+      "SF Haz",
+      "SF Car",
+      "SF DC"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 2,
+      "M": 3,
+      "L": 4
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 6,
+      "M": 9,
+      "L": 12
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "SF Chiller: 1/2 Flavor is SF Dark Choc "
+  },
+  {
+    "id": "mocha_germ_choc_hot",
+    "name": "Germ Choc",
+    "family": "ORIGINAL_MOCHAS",
+    "type": "Hot",
+    "baseType": "Mocha Mix",
+    "flavors": [
+      "Caramel",
+      "Coconut"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 10,
+      "L": 12
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Steam",
+    "notes": "Steam milk, pour over flavor/shots "
+  },
+  {
+    "id": "mocha_germ_choc_iced",
+    "name": "Germ Choc",
+    "family": "ORIGINAL_MOCHAS",
+    "type": "Iced",
+    "baseType": "Mocha Mix",
+    "flavors": [
+      "Caramel",
+      "Coconut"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Pour to mix line, Tom-Tom "
+  },
+  {
+    "id": "mocha_wht_choc_hot",
+    "name": "Wht Choc",
+    "family": "ORIGINAL_MOCHAS",
+    "type": "Hot",
+    "baseType": "Mocha Mix",
+    "flavors": [
+      "White Chocolate"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 10,
+      "L": 12
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Steam",
+    "notes": "Steam milk, pour over flavor/shots "
+  },
+  {
+    "id": "class_latte_hot",
+    "name": "Latte",
+    "family": "CLASSICS",
+    "type": "Hot",
+    "baseType": "Whole Milk",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 1
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 10,
+      "L": 12
+    },
+    "flavorOptional": true,
+    "creamOptional": false,
+    "line": "Steam",
+    "notes": "- "
+  },
+  {
+    "id": "class_latte_iced",
+    "name": "Latte",
+    "family": "CLASSICS",
+    "type": "Iced",
+    "baseType": "Whole Milk",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 1
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": true,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "- "
+  },
+  {
+    "id": "class_carm_mac_hot",
+    "name": "Carm Mac",
+    "family": "CLASSICS",
+    "type": "Hot",
+    "baseType": "Whole Milk",
+    "flavors": [
+      "Vanilla"
+    ],
+    "toppings": [
+      "Drizzle"
+    ],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 1
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 10,
+      "L": 12
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Steam",
+    "notes": "Flav>Milk>Shots>Drizzle "
+  },
+  {
+    "id": "class_carm_mac_iced",
+    "name": "Carm Mac",
+    "family": "CLASSICS",
+    "type": "Iced",
+    "baseType": "Whole Milk",
+    "flavors": [
+      "Vanilla"
+    ],
+    "toppings": [
+      "Drizzle"
+    ],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 1
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 6,
+      "M": 10,
+      "L": 12
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Driz>Flav>Milk>Ice>Shots (Note mix lines) "
+  },
+  {
+    "id": "class_cappuc_hot",
+    "name": "Cappuc",
+    "family": "CLASSICS",
+    "type": "Hot",
+    "baseType": "Whole Milk",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [
+      "Froth"
+    ],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 1
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 2,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 10,
+      "L": 12
+    },
+    "flavorOptional": true,
+    "creamOptional": false,
+    "line": "Steam",
+    "notes": "Half Steam Milk, Half Froth "
+  },
+  {
+    "id": "class_house_hot",
+    "name": "House",
+    "family": "CLASSICS",
+    "type": "Hot",
+    "baseType": "Water",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 1
+    },
+    "espressoShots": {
+      "S": 2,
+      "M": 3,
+      "L": 4
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 1,
+      "M": 2,
+      "L": 2
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "flavorOptional": true,
+    "creamOptional": true,
+    "line": "Fill",
+    "notes": "Leave 2oz gap. Cream is Smooth Mix. "
+  },
+  {
+    "id": "class_chai_hot",
+    "name": "Chai",
+    "family": "CLASSICS",
+    "type": "Hot",
+    "baseType": "Chai Pre-Mix",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 1
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 10,
+      "M": 14,
+      "L": 18
+    },
+    "flavorOptional": true,
+    "creamOptional": false,
+    "line": "Steam",
+    "notes": "Pre-Mix is 1/2 Chai, 1/2 Whole Milk "
+  },
+  {
+    "id": "class_chai_chill",
+    "name": "Chai",
+    "family": "CLASSICS",
+    "type": "Chill",
+    "baseType": "Ice Crm Mix",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 6,
+      "M": 9,
+      "L": 12
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": true,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Conc to 6-9-12, IC Mix to 8-12-16, Blend "
+  },
+  {
+    "id": "class_matcha_hot",
+    "name": "Matcha",
+    "family": "CLASSICS",
+    "type": "Hot",
+    "baseType": "Whole Milk",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 1
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 3,
+      "M": 4,
+      "L": 5
+    },
+    "liquidAmount": {
+      "S": 10,
+      "M": 14,
+      "L": 18
+    },
+    "flavorOptional": true,
+    "creamOptional": false,
+    "line": "Steam",
+    "notes": "Scoop Matcha into pitcher then steam "
+  },
+  {
+    "id": "class_matcha_iced",
+    "name": "Matcha",
+    "family": "CLASSICS",
+    "type": "Iced",
+    "baseType": "Whole Milk",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 1
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 2,
+      "M": 3,
+      "L": 4
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": true,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Dissolve matcha scoops then add milk "
+  },
+  {
+    "id": "class_cold_brew_iced",
+    "name": "Cold Brew",
+    "family": "CLASSICS",
+    "type": "Iced",
+    "baseType": "Cold Brew",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [
+      "Cld Foam"
+    ],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 1
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 1,
+      "M": 2,
+      "L": 2
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": true,
+    "creamOptional": true,
+    "line": "Mix",
+    "notes": "Cream floats on top. Foam only if requested. "
+  },
+  {
+    "id": "energy_7_energy_iced",
+    "name": "7 Energy",
+    "family": "ENERGY",
+    "type": "Iced",
+    "baseType": "7 Energy",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Do Not Tom-Tom "
+  },
+  {
+    "id": "fizz_7_fizz_iced",
+    "name": "7 Fizz",
+    "family": "FIZZ",
+    "type": "Iced",
+    "baseType": "Sparkl Water",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 2,
+      "M": 3,
+      "L": 4
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Do Not Tom-Tom "
+  },
+  {
+    "id": "tea_tea_hot",
+    "name": "Tea",
+    "family": "TEAS",
+    "type": "Hot",
+    "baseType": "Water",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": "Cane Sug",
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 1
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "flavorOptional": true,
+    "creamOptional": false,
+    "line": "Fill",
+    "notes": "Leave 2oz gap "
+  },
+  {
+    "id": "tea_tea_iced",
+    "name": "Tea",
+    "family": "TEAS",
+    "type": "Iced",
+    "baseType": "Water",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": "Cane Sug",
+    "flavorScoops": {
+      "S": 1,
+      "M": 2,
+      "L": 3
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": true,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Steep bags in 3oz hot water 2 min -> Ice/Cold Water "
+  },
+  {
+    "id": "lem_lemon_chill",
+    "name": "Lemon",
+    "family": "LEMONADES",
+    "type": "Chill",
+    "baseType": "Lemonade",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 4,
+      "M": 6,
+      "L": 8
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Conc to 4-6-8, Lem to 8-12-16, Blend "
+  },
+  {
+    "id": "smooth_smooth_blend",
+    "name": "Smooth",
+    "family": "SMOOTHIES",
+    "type": "Blend",
+    "baseType": "Ice Crm Mix",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 2
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 6,
+      "M": 9,
+      "L": 12
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 12,
+      "L": 16
+    },
+    "flavorOptional": true,
+    "creamOptional": false,
+    "line": "Mix",
+    "notes": "Smoothie Mix to 6-9-12, IC Mix to 8-12-16, Blend "
+  },
+  {
+    "id": "kids_kids_hot",
+    "name": "Kids",
+    "family": "KIDS",
+    "type": "Hot",
+    "baseType": "Requested",
+    "flavors": [
+      "Requested"
+    ],
+    "toppings": [],
+    "sweetener": null,
+    "flavorScoops": {
+      "S": 1,
+      "M": 1,
+      "L": 1
+    },
+    "espressoShots": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "teaBags": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "creamScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "concentrateScoops": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "liquidAmount": {
+      "S": 8,
+      "M": 0,
+      "L": 0
+    },
+    "flavorOptional": false,
+    "creamOptional": false,
+    "line": "Steam",
+    "notes": "Steam to 110-120 +1"
+  }
+]
